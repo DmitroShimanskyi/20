@@ -1,0 +1,80 @@
+#tdl{
+    
+    
+    text-decoration: line-through;
+
+}   
+
+#udr{
+    
+    
+    text-decoration: underline;
+
+}   
+
+
+#ovr{
+    
+    text-decoration: overline;
+}
+
+#col{
+    
+    text-decoration-color: red;
+    color: red;
+    text-decoration: overline;
+}
+
+
+#sol{
+    
+   
+    text-decoration: underline;
+     text-decoration-style: solid ;
+
+}
+
+#dob{
+    
+   
+    text-decoration: underline;
+     text-decoration-style: double ;
+
+}
+
+#dot{
+    
+   
+    text-decoration: underline;
+     text-decoration-style: dotted ;
+
+}
+
+#das{
+    
+   
+    text-decoration: underline;
+     text-decoration-style: dashed ;
+
+}
+
+#aut{
+    
+    text-decoration: underline;
+   text-decoration-thickness:auto ;
+
+}
+
+#fon{
+    
+    text-decoration: underline;
+   text-decoration-thickness: length;
+
+}
+
+#aut{
+    
+    text-decoration: underline;
+   text-decoration-thickness:auto ;
+
+}
